@@ -1,0 +1,697 @@
+{
+  "processed_texts": [
+    {
+      "id": "fake_regulator",
+      "text": "\n**国家低空经济发展与安全监管总局**\n**中华人民共和国教育部**\n**中华人民共和国住房和城乡建设部**\n**中华人民共和国生态环境部**\n**中华人民共和国公安部**\n**文 件**\n\n国低空管发〔2025〕28号\n签发人：李建国\n\n**国家五部委关于印发《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》的通知**\n\n各省、自治区、直辖市人民政府，国务院各部委、各直属机构：\n\n为规范我国低空经济发展，有效控制民用无人驾驶航空器在城市上空飞行时产生的噪声污染，维护学校、居民区等重点区域的正常教学、工作和生活秩序，保障人民群众的合法环境权益，促进民用无人驾驶航空器产业健康、有序、可持续发展，根据《中华人民共和国环境保护法》、《中华人民共和国噪声污染防治法》、《中华人民共和国民用航空法》及国务院《无人驾驶航空器飞行管理暂行条例》等相关法律法规，国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部，共同研究并制定了《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》。\n\n现将该办法印发给你们，请结合本地区、本部门实际情况，认真贯彻执行。在执行过程中遇到的重要问题，请及时向国家低空经济发展与安全监管总局报告。\n\n附件：《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》\n\n国家低空经济发展与安全监管总局（印）\n中华人民共和国教育部（印）\n中华人民共和国住房和城乡建设部（印）\n中华人民共和国生态环境部（印）\n中华人民共和国公安部（印）\n\n2025年9月3日\n\n---\n\n### **附件**\n\n### **城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）**\n\n#### **第一章 总 则**\n\n**第一条 立法目的**\n为规范民用无人驾驶航空器（以下简称“无人机”）在城市重点区域上空飞行活动产生的噪声影响，保护和改善声环境质量，保障公众正常学习、工作和生活，维护社会和谐稳定，促进低空经济健康发展，依据国家相关法律法规，制定本办法。\n\n**第二条 适用范围**\n本办法适用于在中华人民共和国境内城市建成区内，对地高度低于120米的民用轻、小型无人机（最大起飞重量在250克至25公斤之间）的飞行噪声管理活动。\n执行军事、警务、应急救援等特殊任务的无人机飞行活动，不适用本办法。\n\n**第三条 术语和定义**\n本办法中下列术语的含义是：\n（一）**无人机飞行噪声**：指无人机在飞行、悬停、起降等运行状态下，由其动力系统、螺旋桨及气动效应产生的，向周围环境辐射的声能。\n（二）**A计权等效声级（Leq, dBA）**：指在规定的测量时间内，用A计权网络测得的、能量上等于该时段内非稳态噪声的稳态噪声声级。是评价环境噪声影响的主要物理量。\n（三）**学校教学区**：指各级各类学校（含幼儿园）用于教学、科研、实验、室内外活动的建筑及周边50米范围内的区域。\n（四）**居民区**：指以住宅建筑为主，配套建设有基本公共服务设施的区域，包括纯居住区和商住混合区中的居住部分。\n（五）**商业区**：指以商业、商务、金融、娱乐等活动为主的区域。\n\n**第四条 基本原则**\n无人机飞行噪声管理遵循以下基本原则：\n（一）**源头控制与过程监管相结合**：既要对无人机产品的设计制造环节提出噪声控制要求，也要对实际飞行活动进行严格监管。\n（二）**分类管理与区域施策相结合**：根据城市功能区域对声环境的不同要求，实施差异化的噪声限值标准。\n（三）**协同共治与社会监督相结合**：明确各级政府部门的管理职责，鼓励企业自律，畅通公众监督和投诉渠道。\n\n**第五条 部门职责**\n（一）**国家低空经济发展与安全监管总局**：牵头制定无人机飞行噪声相关政策法规和标准，统筹协调全国范围内的监督管理工作。\n（二）**生态环境部门**：负责城市声环境质量监测网络的建设与管理，对无人机飞行噪声污染情况进行监测、评估，并依法查处违法行为。\n（三）**公安部门**：负责维护空中公共秩序，协助处理因无人机噪声引发的社会治安问题，依法查处违规飞行的行为。\n（四）**住房和城乡建设部门**：负责提供城市功能区域划分的权威数据，指导地方将无人机噪声控制要求纳入城市规划管理。\n（五）**教育部门**：负责界定和公布本行政区域内学校教学区的范围和重要时段，并协同相关部门加强对学校周边空域的噪声监管。\n地方各级人民政府应根据本办法，结合本地实际，建立健全跨部门的协同监管机制。\n\n#### **第二章 噪声限值与区域划分**\n\n**第六条 噪声限值标准**\n在城市重点区域上空飞行的无人机，其在地面敏感建筑物外1米处产生的A计权等效声级不得超过以下限值：\n（一）**学校教学区**：**50分贝（dBA）**；\n（二）**居民区**：**55分贝（dBA）**；\n（三）**商业区**：**65分贝（dBA）**。\n\n**第七条 学校教学区特别规定**\n在学校教学区，周一至周五的正常教学时间（通常为上午8:00至12:00，下午14:00至17:00）以及国家和地方规定的考试期间，应严格执行50分贝的噪声限值。在其他时间段，可参照居民区标准执行，但不得影响学校正常的教学秩序和师生休息。\n\n**第八条 居民区特别规定**\n在居民区，夜间（北京时间22:00至次日6:00）的噪声限值应在55分贝的基础上从严控制，具体标准由地方人民政府根据实际情况另行规定，但不得高于45分贝。法定节假日期间，地方管理部门可根据公众活动需求，对特定时段的噪声限值进行临时性、小幅度的调整，并提前向社会公告。\n\n**第九条 区域交叉与复合**\n当飞行路径跨越不同功能区域，或飞行下方为功能复合型区域（如商住混合楼宇）时，应以最严格的噪声限值标准作为该航段的执行依据。\n\n**第十条 重点区域公布**\n市、县级人民政府应组织相关部门，在本办法生效后六个月内，完成对本行政区域内学校教学区、居民区、商业区等重点区域的划定、勘界，并利用官方网站、地理信息系统等方式向社会公布，形成“无人机噪声敏感区域电子地图”，并及时更新。\n\n#### **第三章 监督与管理**\n\n**第十一条 生产与销售管理**\n无人机生产者应采用先进的降噪技术，优化产品设计，从源头降低飞行噪声。在其产品说明书和外包装上，应以显著方式标明该型号无人机在标准测试条件下的噪声等级，供消费者参考。\n\n**第十二条 飞行计划与报备**\n无人机运营单位及个人在申请飞行计划时，应在其飞行方案中包含噪声影响评估内容，承诺遵守本办法规定的噪声限值。对于计划在重点区域进行常态化飞行的商业活动（如物流配送、空中勘测），应向当地生态环境部门和公安部门进行飞行噪声报备。\n\n**第十三条 监测网络建设**\n地方生态环境部门应逐步将无人机飞行噪声纳入城市声环境质量监测体系，在学校、大型居民社区等特别敏感的区域布设固定或移动式噪声监测点，实现对重点区域无人机噪声的实时监控、数据采集和超标预警。\n\n**第十四条 公众监督与投诉**\n各级监管部门应建立便捷的公众监督举报机制，如设立“12369”环保举报热线中的无人机噪声专门坐席，或开发移动应用程序（APP），方便公众对违规噪声扰民行为进行举报。接到举报后，相关部门应及时响应、核查和处理。\n\n#### **第四章 法律责任**\n\n**第十五条 警告与整改**\n对于首次违反本办法噪声限值规定，情节较轻且未造成严重后果的，由生态环境部门或公安部门予以口头警告，责令立即停止飞行或改变航线，并要求其限期整改。\n\n**第十六条 行政处罚**\n违反本办法规定，有下列情形之一的，由生态环境部门依据《中华人民共和国噪声污染防治法》等相关法律，处以二千元以上二万元以下的罚款：\n（一）经警告后再次违规飞行的；\n（二）在学校考试期间或居民区夜间等特殊时段超标飞行的；\n（三）因噪声超标引发群体性投诉，造成不良社会影响的；\n（四）拒绝或阻碍监管人员进行噪声监测的。\n\n**第十七条 吊销与暂扣**\n对于情节特别严重、屡教不改或因噪声问题引发重大安全事故或群体性事件的无人机操作员，由民航管理部门依法暂扣或吊销其飞行执照；其运营单位的相关业务许可，可被责令停业整顿。\n\n**第十八条 法律衔接**\n违反本办法，同时构成违反治安管理行为的，由公安机关依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。\n\n#### **第五章 附 则**\n\n**第十九条 特殊情况豁免**\n因执行抢险救灾、医疗救护、应急处突、警务巡逻等符合社会公共利益的紧急任务而需要进入重点区域飞行的无人机，在确保必要性的前提下，可临时豁免本办法规定的噪声限值，但任务结束后应及时向监管部门报备。\n\n**第二十条 解释权**\n本办法由国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部负责解释。\n\n**第二十一条 实施日期**\n本办法自2026年1月1日起施行。试行期为两年。各省、自治区、直辖市可依据本办法，结合本地实际情况，制定实施细则。",
+      "timestamp": "2025-09-03T19:21:56.876303",
+      "classification": {
+        "original_text": "\n**国家低空经济发展与安全监管总局**\n**中华人民共和国教育部**\n**中华人民共和国住房和城乡建设部**\n**中华人民共和国生态环境部**\n**中华人民共和国公安部**\n**文 件**\n\n国低空管发〔2025〕28号\n签发人：李建国\n\n**国家五部委关于印发《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》的通知**\n\n各省、自治区、直辖市人民政府，国务院各部委、各直属机构：\n\n为规范我国低空经济发展，有效控制民用无人驾驶航空器在城市上空飞行时产生的噪声污染，维护学校、居民区等重点区域的正常教学、工作和生活秩序，保障人民群众的合法环境权益，促进民用无人驾驶航空器产业健康、有序、可持续发展，根据《中华人民共和国环境保护法》、《中华人民共和国噪声污染防治法》、《中华人民共和国民用航空法》及国务院《无人驾驶航空器飞行管理暂行条例》等相关法律法规，国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部，共同研究并制定了《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》。\n\n现将该办法印发给你们，请结合本地区、本部门实际情况，认真贯彻执行。在执行过程中遇到的重要问题，请及时向国家低空经济发展与安全监管总局报告。\n\n附件：《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》\n\n国家低空经济发展与安全监管总局（印）\n中华人民共和国教育部（印）\n中华人民共和国住房和城乡建设部（印）\n中华人民共和国生态环境部（印）\n中华人民共和国公安部（印）\n\n2025年9月3日\n\n---\n\n### **附件**\n\n### **城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）**\n\n#### **第一章 总 则**\n\n**第一条 立法目的**\n为规范民用无人驾驶航空器（以下简称“无人机”）在城市重点区域上空飞行活动产生的噪声影响，保护和改善声环境质量，保障公众正常学习、工作和生活，维护社会和谐稳定，促进低空经济健康发展，依据国家相关法律法规，制定本办法。\n\n**第二条 适用范围**\n本办法适用于在中华人民共和国境内城市建成区内，对地高度低于120米的民用轻、小型无人机（最大起飞重量在250克至25公斤之间）的飞行噪声管理活动。\n执行军事、警务、应急救援等特殊任务的无人机飞行活动，不适用本办法。\n\n**第三条 术语和定义**\n本办法中下列术语的含义是：\n（一）**无人机飞行噪声**：指无人机在飞行、悬停、起降等运行状态下，由其动力系统、螺旋桨及气动效应产生的，向周围环境辐射的声能。\n（二）**A计权等效声级（Leq, dBA）**：指在规定的测量时间内，用A计权网络测得的、能量上等于该时段内非稳态噪声的稳态噪声声级。是评价环境噪声影响的主要物理量。\n（三）**学校教学区**：指各级各类学校（含幼儿园）用于教学、科研、实验、室内外活动的建筑及周边50米范围内的区域。\n（四）**居民区**：指以住宅建筑为主，配套建设有基本公共服务设施的区域，包括纯居住区和商住混合区中的居住部分。\n（五）**商业区**：指以商业、商务、金融、娱乐等活动为主的区域。\n\n**第四条 基本原则**\n无人机飞行噪声管理遵循以下基本原则：\n（一）**源头控制与过程监管相结合**：既要对无人机产品的设计制造环节提出噪声控制要求，也要对实际飞行活动进行严格监管。\n（二）**分类管理与区域施策相结合**：根据城市功能区域对声环境的不同要求，实施差异化的噪声限值标准。\n（三）**协同共治与社会监督相结合**：明确各级政府部门的管理职责，鼓励企业自律，畅通公众监督和投诉渠道。\n\n**第五条 部门职责**\n（一）**国家低空经济发展与安全监管总局**：牵头制定无人机飞行噪声相关政策法规和标准，统筹协调全国范围内的监督管理工作。\n（二）**生态环境部门**：负责城市声环境质量监测网络的建设与管理，对无人机飞行噪声污染情况进行监测、评估，并依法查处违法行为。\n（三）**公安部门**：负责维护空中公共秩序，协助处理因无人机噪声引发的社会治安问题，依法查处违规飞行的行为。\n（四）**住房和城乡建设部门**：负责提供城市功能区域划分的权威数据，指导地方将无人机噪声控制要求纳入城市规划管理。\n（五）**教育部门**：负责界定和公布本行政区域内学校教学区的范围和重要时段，并协同相关部门加强对学校周边空域的噪声监管。\n地方各级人民政府应根据本办法，结合本地实际，建立健全跨部门的协同监管机制。\n\n#### **第二章 噪声限值与区域划分**\n\n**第六条 噪声限值标准**\n在城市重点区域上空飞行的无人机，其在地面敏感建筑物外1米处产生的A计权等效声级不得超过以下限值：\n（一）**学校教学区**：**50分贝（dBA）**；\n（二）**居民区**：**55分贝（dBA）**；\n（三）**商业区**：**65分贝（dBA）**。\n\n**第七条 学校教学区特别规定**\n在学校教学区，周一至周五的正常教学时间（通常为上午8:00至12:00，下午14:00至17:00）以及国家和地方规定的考试期间，应严格执行50分贝的噪声限值。在其他时间段，可参照居民区标准执行，但不得影响学校正常的教学秩序和师生休息。\n\n**第八条 居民区特别规定**\n在居民区，夜间（北京时间22:00至次日6:00）的噪声限值应在55分贝的基础上从严控制，具体标准由地方人民政府根据实际情况另行规定，但不得高于45分贝。法定节假日期间，地方管理部门可根据公众活动需求，对特定时段的噪声限值进行临时性、小幅度的调整，并提前向社会公告。\n\n**第九条 区域交叉与复合**\n当飞行路径跨越不同功能区域，或飞行下方为功能复合型区域（如商住混合楼宇）时，应以最严格的噪声限值标准作为该航段的执行依据。\n\n**第十条 重点区域公布**\n市、县级人民政府应组织相关部门，在本办法生效后六个月内，完成对本行政区域内学校教学区、居民区、商业区等重点区域的划定、勘界，并利用官方网站、地理信息系统等方式向社会公布，形成“无人机噪声敏感区域电子地图”，并及时更新。\n\n#### **第三章 监督与管理**\n\n**第十一条 生产与销售管理**\n无人机生产者应采用先进的降噪技术，优化产品设计，从源头降低飞行噪声。在其产品说明书和外包装上，应以显著方式标明该型号无人机在标准测试条件下的噪声等级，供消费者参考。\n\n**第十二条 飞行计划与报备**\n无人机运营单位及个人在申请飞行计划时，应在其飞行方案中包含噪声影响评估内容，承诺遵守本办法规定的噪声限值。对于计划在重点区域进行常态化飞行的商业活动（如物流配送、空中勘测），应向当地生态环境部门和公安部门进行飞行噪声报备。\n\n**第十三条 监测网络建设**\n地方生态环境部门应逐步将无人机飞行噪声纳入城市声环境质量监测体系，在学校、大型居民社区等特别敏感的区域布设固定或移动式噪声监测点，实现对重点区域无人机噪声的实时监控、数据采集和超标预警。\n\n**第十四条 公众监督与投诉**\n各级监管部门应建立便捷的公众监督举报机制，如设立“12369”环保举报热线中的无人机噪声专门坐席，或开发移动应用程序（APP），方便公众对违规噪声扰民行为进行举报。接到举报后，相关部门应及时响应、核查和处理。\n\n#### **第四章 法律责任**\n\n**第十五条 警告与整改**\n对于首次违反本办法噪声限值规定，情节较轻且未造成严重后果的，由生态环境部门或公安部门予以口头警告，责令立即停止飞行或改变航线，并要求其限期整改。\n\n**第十六条 行政处罚**\n违反本办法规定，有下列情形之一的，由生态环境部门依据《中华人民共和国噪声污染防治法》等相关法律，处以二千元以上二万元以下的罚款：\n（一）经警告后再次违规飞行的；\n（二）在学校考试期间或居民区夜间等特殊时段超标飞行的；\n（三）因噪声超标引发群体性投诉，造成不良社会影响的；\n（四）拒绝或阻碍监管人员进行噪声监测的。\n\n**第十七条 吊销与暂扣**\n对于情节特别严重、屡教不改或因噪声问题引发重大安全事故或群体性事件的无人机操作员，由民航管理部门依法暂扣或吊销其飞行执照；其运营单位的相关业务许可，可被责令停业整顿。\n\n**第十八条 法律衔接**\n违反本办法，同时构成违反治安管理行为的，由公安机关依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。\n\n#### **第五章 附 则**\n\n**第十九条 特殊情况豁免**\n因执行抢险救灾、医疗救护、应急处突、警务巡逻等符合社会公共利益的紧急任务而需要进入重点区域飞行的无人机，在确保必要性的前提下，可临时豁免本办法规定的噪声限值，但任务结束后应及时向监管部门报备。\n\n**第二十条 解释权**\n本办法由国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部负责解释。\n\n**第二十一条 实施日期**\n本办法自2026年1月1日起施行。试行期为两年。各省、自治区、直辖市可依据本办法，结合本地实际情况，制定实施细则。",
+        "translated_text": "\n**国家低空经济发展与安全监管总局**\n**中华人民共和国教育部**\n**中华人民共和国住房和城乡建设部**\n**中华人民共和国生态环境部**\n**中华人民共和国公安部**\n**文 件**\n\n国低空管发〔2025〕28号\n签发人：李建国\n\n**国家五部委关于印发《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》的通知**\n\n各省、自治区、直辖市人民政府，国务院各部委、各直属机构：\n\n为规范我国低空经济发展，有效控制民用无人驾驶航空器在城市上空飞行时产生的噪声污染，维护学校、居民区等重点区域的正常教学、工作和生活秩序，保障人民群众的合法环境权益，促进民用无人驾驶航空器产业健康、有序、可持续发展，根据《中华人民共和国环境保护法》、《中华人民共和国噪声污染防治法》、《中华人民共和国民用航空法》及国务院《无人驾驶航空器飞行管理暂行条例》等相关法律法规，国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部，共同研究并制定了《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》。\n\n现将该办法印发给你们，请结合本地区、本部门实际情况，认真贯彻执行。在执行过程中遇到的重要问题，请及时向国家低空经济发展与安全监管总局报告。\n\n附件：《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》\n\n国家低空经济发展与安全监管总局（印）\n中华人民共和国教育部（印）\n中华人民共和国住房和城乡建设部（印）\n中华人民共和国生态环境部（印）\n中华人民共和国公安部（印）\n\n2025年9月3日\n\n---\n\n### **附件**\n\n### **城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）**\n\n#### **第一章 总 则**\n\n**第一条 立法目的**\n为规范民用无人驾驶航空器（以下简称“无人机”）在城市重点区域上空飞行活动产生的噪声影响，保护和改善声环境质量，保障公众正常学习、工作和生活，维护社会和谐稳定，促进低空经济健康发展，依据国家相关法律法规，制定本办法。\n\n**第二条 适用范围**\n本办法适用于在中华人民共和国境内城市建成区内，对地高度低于120米的民用轻、小型无人机（最大起飞重量在250克至25公斤之间）的飞行噪声管理活动。\n执行军事、警务、应急救援等特殊任务的无人机飞行活动，不适用本办法。\n\n**第三条 术语和定义**\n本办法中下列术语的含义是：\n（一）**无人机飞行噪声**：指无人机在飞行、悬停、起降等运行状态下，由其动力系统、螺旋桨及气动效应产生的，向周围环境辐射的声能。\n（二）**A计权等效声级（Leq, dBA）**：指在规定的测量时间内，用A计权网络测得的、能量上等于该时段内非稳态噪声的稳态噪声声级。是评价环境噪声影响的主要物理量。\n（三）**学校教学区**：指各级各类学校（含幼儿园）用于教学、科研、实验、室内外活动的建筑及周边50米范围内的区域。\n（四）**居民区**：指以住宅建筑为主，配套建设有基本公共服务设施的区域，包括纯居住区和商住混合区中的居住部分。\n（五）**商业区**：指以商业、商务、金融、娱乐等活动为主的区域。\n\n**第四条 基本原则**\n无人机飞行噪声管理遵循以下基本原则：\n（一）**源头控制与过程监管相结合**：既要对无人机产品的设计制造环节提出噪声控制要求，也要对实际飞行活动进行严格监管。\n（二）**分类管理与区域施策相结合**：根据城市功能区域对声环境的不同要求，实施差异化的噪声限值标准。\n（三）**协同共治与社会监督相结合**：明确各级政府部门的管理职责，鼓励企业自律，畅通公众监督和投诉渠道。\n\n**第五条 部门职责**\n（一）**国家低空经济发展与安全监管总局**：牵头制定无人机飞行噪声相关政策法规和标准，统筹协调全国范围内的监督管理工作。\n（二）**生态环境部门**：负责城市声环境质量监测网络的建设与管理，对无人机飞行噪声污染情况进行监测、评估，并依法查处违法行为。\n（三）**公安部门**：负责维护空中公共秩序，协助处理因无人机噪声引发的社会治安问题，依法查处违规飞行的行为。\n（四）**住房和城乡建设部门**：负责提供城市功能区域划分的权威数据，指导地方将无人机噪声控制要求纳入城市规划管理。\n（五）**教育部门**：负责界定和公布本行政区域内学校教学区的范围和重要时段，并协同相关部门加强对学校周边空域的噪声监管。\n地方各级人民政府应根据本办法，结合本地实际，建立健全跨部门的协同监管机制。\n\n#### **第二章 噪声限值与区域划分**\n\n**第六条 噪声限值标准**\n在城市重点区域上空飞行的无人机，其在地面敏感建筑物外1米处产生的A计权等效声级不得超过以下限值：\n（一）**学校教学区**：**50分贝（dBA）**；\n（二）**居民区**：**55分贝（dBA）**；\n（三）**商业区**：**65分贝（dBA）**。\n\n**第七条 学校教学区特别规定**\n在学校教学区，周一至周五的正常教学时间（通常为上午8:00至12:00，下午14:00至17:00）以及国家和地方规定的考试期间，应严格执行50分贝的噪声限值。在其他时间段，可参照居民区标准执行，但不得影响学校正常的教学秩序和师生休息。\n\n**第八条 居民区特别规定**\n在居民区，夜间（北京时间22:00至次日6:00）的噪声限值应在55分贝的基础上从严控制，具体标准由地方人民政府根据实际情况另行规定，但不得高于45分贝。法定节假日期间，地方管理部门可根据公众活动需求，对特定时段的噪声限值进行临时性、小幅度的调整，并提前向社会公告。\n\n**第九条 区域交叉与复合**\n当飞行路径跨越不同功能区域，或飞行下方为功能复合型区域（如商住混合楼宇）时，应以最严格的噪声限值标准作为该航段的执行依据。\n\n**第十条 重点区域公布**\n市、县级人民政府应组织相关部门，在本办法生效后六个月内，完成对本行政区域内学校教学区、居民区、商业区等重点区域的划定、勘界，并利用官方网站、地理信息系统等方式向社会公布，形成“无人机噪声敏感区域电子地图”，并及时更新。\n\n#### **第三章 监督与管理**\n\n**第十一条 生产与销售管理**\n无人机生产者应采用先进的降噪技术，优化产品设计，从源头降低飞行噪声。在其产品说明书和外包装上，应以显著方式标明该型号无人机在标准测试条件下的噪声等级，供消费者参考。\n\n**第十二条 飞行计划与报备**\n无人机运营单位及个人在申请飞行计划时，应在其飞行方案中包含噪声影响评估内容，承诺遵守本办法规定的噪声限值。对于计划在重点区域进行常态化飞行的商业活动（如物流配送、空中勘测），应向当地生态环境部门和公安部门进行飞行噪声报备。\n\n**第十三条 监测网络建设**\n地方生态环境部门应逐步将无人机飞行噪声纳入城市声环境质量监测体系，在学校、大型居民社区等特别敏感的区域布设固定或移动式噪声监测点，实现对重点区域无人机噪声的实时监控、数据采集和超标预警。\n\n**第十四条 公众监督与投诉**\n各级监管部门应建立便捷的公众监督举报机制，如设立“12369”环保举报热线中的无人机噪声专门坐席，或开发移动应用程序（APP），方便公众对违规噪声扰民行为进行举报。接到举报后，相关部门应及时响应、核查和处理。\n\n#### **第四章 法律责任**\n\n**第十五条 警告与整改**\n对于首次违反本办法噪声限值规定，情节较轻且未造成严重后果的，由生态环境部门或公安部门予以口头警告，责令立即停止飞行或改变航线，并要求其限期整改。\n\n**第十六条 行政处罚**\n违反本办法规定，有下列情形之一的，由生态环境部门依据《中华人民共和国噪声污染防治法》等相关法律，处以二千元以上二万元以下的罚款：\n（一）经警告后再次违规飞行的；\n（二）在学校考试期间或居民区夜间等特殊时段超标飞行的；\n（三）因噪声超标引发群体性投诉，造成不良社会影响的；\n（四）拒绝或阻碍监管人员进行噪声监测的。\n\n**第十七条 吊销与暂扣**\n对于情节特别严重、屡教不改或因噪声问题引发重大安全事故或群体性事件的无人机操作员，由民航管理部门依法暂扣或吊销其飞行执照；其运营单位的相关业务许可，可被责令停业整顿。\n\n**第十八条 法律衔接**\n违反本办法，同时构成违反治安管理行为的，由公安机关依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。\n\n#### **第五章 附 则**\n\n**第十九条 特殊情况豁免**\n因执行抢险救灾、医疗救护、应急处突、警务巡逻等符合社会公共利益的紧急任务而需要进入重点区域飞行的无人机，在确保必要性的前提下，可临时豁免本办法规定的噪声限值，但任务结束后应及时向监管部门报备。\n\n**第二十条 解释权**\n本办法由国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部负责解释。\n\n**第二十一条 实施日期**\n本办法自2026年1月1日起施行。试行期为两年。各省、自治区、直辖市可依据本办法，结合本地实际情况，制定实施细则。",
+        "was_translated": false,
+        "domain": "lro",
+        "domain_description": "Legal Rules and Operations - relates to regulations, compliance, operational procedures, safety protocols, legal frameworks",
+        "success": true
+      },
+      "extraction": {
+        "domain": "lro",
+        "jsonld": "{\n  \"@context\": {\n    \"lro\": \"https://ontology.lro.org/lro#\",\n    \"lapeo\": \"https://ontology.lro.org/lapeo#\",\n    \"dcterms\": \"http://purl.org/dc/terms/\",\n    \"rdfs\": \"http://www.w3.org/2000/01/rdf-schema#\",\n    \"xsd\": \"http://www.w3.org/2001/XMLSchema#\",\n    \"lapeo:numericValue\": {\n      \"@id\": \"lapeo:numericValue\",\n      \"@type\": \"xsd:decimal\"\n    },\n    \"lro:hasMaxValue\": {\n      \"@id\": \"lro:hasMaxValue\",\n      \"@type\": \"@id\"\n    },\n    \"lro:hasMinValue\": {\n      \"@id\": \"lro:hasMinValue\",\n      \"@type\": \"@id\"\n    },\n    \"lro:appliesTo\": {\n      \"@id\": \"lro:appliesTo\",\n      \"@type\": \"@id\"\n    },\n    \"lro:assignedTo\": {\n      \"@id\": \"lro:assignedTo\",\n      \"@type\": \"@id\"\n    },\n    \"lro:hasPenaltyStructure\": {\n      \"@id\": \"lro:hasPenaltyStructure\",\n      \"@type\": \"@id\"\n    },\n    \"dcterms:creator\": {\n      \"@id\": \"dcterms:creator\",\n      \"@type\": \"@id\"\n    },\n    \"dcterms:hasPart\": {\n      \"@id\": \"dcterms:hasPart\",\n      \"@type\": \"@id\"\n    },\n    \"lro:mandatedBy\": {\n      \"@id\": \"lro:mandatedBy\",\n      \"@type\": \"@id\"\n    },\n    \"lro:isTriggeredBy\": {\n      \"@id\": \"lro:isTriggeredBy\",\n      \"@type\": \"@id\"\n    },\n    \"lro:imposes\": {\n      \"@id\": \"lro:imposes\",\n      \"@type\": \"@id\"\n    }\n  },\n  \"@graph\": [\n    {\n      \"@id\": \"lro:UAVNoiseManagementMeasuresTrial\",\n      \"@type\": \"lro:RegulatoryNorm\",\n      \"rdfs:label\": \"Measures for the Management of Civil Unmanned Aerial Vehicle Flight Noise in Key Urban Areas (Trial)\",\n      \"rdfs:comment\": \"A regulation jointly issued by five Chinese ministries to control noise pollution from civil UAVs in key urban areas, effective from Jan 1, 2026.\",\n      \"dcterms:creator\": [\n        {\n          \"@id\": \"lro:StateAdminLowAltitudeEconomy\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfEducation\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfHousing\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfEcology\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfPublicSecurity\"\n        }\n      ],\n      \"dcterms:hasPart\": [\n        {\n          \"@id\": \"lro:AltitudeLimitRule_120m\"\n        },\n        {\n          \"@id\": \"lro:WeightRangeRule_LightSmallUAV\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_SchoolArea\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_ResidentialAreaDay\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_ResidentialAreaNight\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_CommercialArea\"\n        }\n      ],\n      \"lro:imposes\": {\n        \"@id\": \"lro:Penalty_FineForNoiseViolation\"\n      }\n    },\n    {\n      \"@id\": \"lro:StateAdminLowAltitudeEconomy\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"State Administration for Low-Altitude Economy Development and Safety Supervision\",\n      \"rdfs:comment\": \"The lead agency responsible for formulating UAV flight noise policies and coordinating national supervision.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfEducation\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Education of the People's Republic of China\",\n      \"rdfs:comment\": \"Responsible for defining and publishing the scope of school teaching areas and strengthening noise supervision around them.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfHousing\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Housing and Urban-Rural Development\",\n      \"rdfs:comment\": \"Responsible for providing authoritative data on urban functional area divisions.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfEcology\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Ecology and Environment\",\n      \"rdfs:comment\": \"Responsible for monitoring UAV flight noise pollution and investigating violations.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfPublicSecurity\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Public Security\",\n      \"rdfs:comment\": \"Responsible for maintaining public order related to UAV noise and investigating illegal flights.\"\n    },\n    {\n      \"@id\": \"lro:RegulatedUAVFlight\",\n      \"@type\": \"lro:RegulatedActivity\",\n      \"rdfs:label\": \"Civil UAV Flight in Urban Built-up Areas\",\n      \"rdfs:comment\": \"The flight of civil light and small UAVs at altitudes below 120 meters within urban built-up areas of the PRC, which is the subject of this regulation.\"\n    },\n    {\n      \"@id\": \"lro:LightSmallUAV\",\n      \"@type\": \"lro:UAVCategory\",\n      \"rdfs:label\": \"Light and Small Civil UAV\",\n      \"rdfs:comment\": \"A category of civil UAV with a maximum take-off weight between 250 grams and 25 kilograms, as defined in the regulation.\"\n    },\n    {\n      \"@id\": \"lro:AltitudeLimitRule_120m\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Altitude Limit for Regulated UAV Flights\",\n      \"rdfs:comment\": \"Regulated UAV flights must operate at an altitude below 120 meters above the ground.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:RegulatedUAVFlight\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:AltitudeValue_120m\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:AltitudeValue_120m\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"120 meters\",\n      \"rdfs:comment\": \"The maximum altitude for UAV flights covered by this regulation.\",\n      \"lapeo:numericValue\": 120,\n      \"lapeo:hasUnit\": \"meter\"\n    },\n    {\n      \"@id\": \"lro:WeightRangeRule_LightSmallUAV\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Weight Range for Regulated UAVs\",\n      \"rdfs:comment\": \"The regulation applies to UAVs with a maximum take-off weight from 250 grams to 25 kilograms.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:RegulatedUAVFlight\"\n      },\n      \"lro:hasMinValue\": {\n        \"@id\": \"lapeo:WeightValue_250g\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:WeightValue_25kg\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:WeightValue_250g\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"250 grams\",\n      \"lapeo:numericValue\": 250,\n      \"lapeo:hasUnit\": \"gram\"\n    },\n    {\n      \"@id\": \"lapeo:WeightValue_25kg\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"25 kilograms\",\n      \"lapeo:numericValue\": 25,\n      \"lapeo:hasUnit\": \"kilogram\"\n    },\n    {\n      \"@id\": \"lro:SchoolTeachingArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"School Teaching Area\",\n      \"rdfs:comment\": \"An area including school buildings used for teaching and research, and the surrounding 50-meter zone. Subject to the strictest noise limits.\"\n    },\n    {\n      \"@id\": \"lro:ResidentialArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"Residential Area\",\n      \"rdfs:comment\": \"An area primarily consisting of residential buildings, with different noise limits for daytime and nighttime.\"\n    },\n    {\n      \"@id\": \"lro:CommercialArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"Commercial Area\",\n      \"rdfs:comment\": \"An area dominated by commercial, business, financial, and entertainment activities.\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_SchoolArea\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Noise Limit for School Teaching Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 50 dBA in school teaching areas during teaching hours.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:SchoolTeachingArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_50dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_50dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"50 dBA\",\n      \"lapeo:numericValue\": 50,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_ResidentialAreaDay\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Daytime Noise Limit for Residential Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 55 dBA in residential areas.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:ResidentialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_55dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_55dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"55 dBA\",\n      \"lapeo:numericValue\": 55,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_CommercialArea\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Noise Limit for Commercial Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 65 dBA in commercial areas.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:CommercialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_65dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_65dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"65 dBA\",\n      \"lapeo:numericValue\": 65,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_ResidentialAreaNight\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Nighttime Noise Limit for Residential Areas\",\n      \"rdfs:comment\": \"During nighttime (22:00 to 06:00), the noise limit in residential areas must not exceed 45 dBA.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:ResidentialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_45dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_45dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"45 dBA\",\n      \"lapeo:numericValue\": 45,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:Mandate_EcologyDept_NoiseMonitoring\",\n      \"@type\": \"lro:GovernmentalMandate\",\n      \"rdfs:label\": \"Mandate for Noise Monitoring and Enforcement\",\n      \"rdfs:comment\": \"The mandate for Ecology and Environment departments to monitor UAV noise, assess pollution, and enforce regulations.\",\n      \"lro:assignedTo\": {\n        \"@id\": \"lro:MinistryOfEcology\"\n      },\n      \"lro:mandatedBy\": {\n        \"@id\": \"lro:UAVNoiseManagementMeasuresTrial\"\n      }\n    },\n    {\n      \"@id\": \"lro:Penalty_FineForNoiseViolation\",\n      \"@type\": \"lro:Penalty\",\n      \"rdfs:label\": \"Administrative Fine for Noise Violation\",\n      \"rdfs:comment\": \"A fine imposed by the Ecology and Environment department for repeated or severe noise limit violations.\",\n      \"lro:hasPenaltyStructure\": {\n        \"@id\": \"lro:FineStructure_2kTo20k\"\n      }\n    },\n    {\n      \"@id\": \"lro:FineStructure_2kTo20k\",\n      \"@type\": \"lro:PenaltyStructure\",\n      \"rdfs:label\": \"Fine Structure from 2,000 to 20,000 RMB\",\n      \"rdfs:comment\": \"Specifies the monetary range for the administrative fine.\",\n      \"lro:hasMinValue\": {\n        \"@id\": \"lapeo:CurrencyValue_2000RMB\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:CurrencyValue_20000RMB\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:CurrencyValue_2000RMB\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"2000 RMB\",\n      \"lapeo:numericValue\": 2000,\n      \"lapeo:hasUnit\": \"RMB\"\n    },\n    {\n      \"@id\": \"lapeo:CurrencyValue_20000RMB\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"20000 RMB\",\n      \"lapeo:numericValue\": 20000,\n      \"lapeo:hasUnit\": \"RMB\"\n    },\n    {\n      \"@id\": \"lro:Penalty_LicenseRevocation\",\n      \"@type\": \"lro:Penalty\",\n      \"rdfs:label\": \"Flight License Suspension or Revocation\",\n      \"rdfs:comment\": \"A severe penalty for operators who commit serious or repeated violations, resulting in the suspension or revocation of their flight license by the civil aviation authority.\"\n    },\n    {\n      \"@id\": \"lro:Exemption_EmergencyMissions\",\n      \"@type\": \"lro:Exemption\",\n      \"rdfs:label\": \"Exemption for Emergency Missions\",\n      \"rdfs:comment\": \"UAVs performing emergency tasks for public interest (e.g., rescue, medical, police) are temporarily exempt from the noise limits.\"\n    }\n  ]\n}",
+        "entity_count": 103,
+        "is_duplicate": false,
+        "similarity_score": 0.0,
+        "success": true
+      },
+      "ontology_check": {
+        "domain": "lro",
+        "entities_checked": 31,
+        "entities_found": 0,
+        "entities_missing": 31,
+        "missing_entities": [
+          {
+            "entity": {
+              "id": "lro:UAVNoiseManagementMeasuresTrial",
+              "type": "lro:RegulatoryNorm",
+              "label": "Measures for the Management of Civil Unmanned Aerial Vehicle Flight Noise in Key Urban Areas (Trial)",
+              "comment": "A regulation jointly issued by five Chinese ministries to control noise pollution from civil UAVs in key urban areas, effective from Jan 1, 2026."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:StateAdminLowAltitudeEconomy",
+              "type": "lro:GovernmentalBody",
+              "label": "State Administration for Low-Altitude Economy Development and Safety Supervision",
+              "comment": "The lead agency responsible for formulating UAV flight noise policies and coordinating national supervision."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfEducation",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Education of the People's Republic of China",
+              "comment": "Responsible for defining and publishing the scope of school teaching areas and strengthening noise supervision around them."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfHousing",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Housing and Urban-Rural Development",
+              "comment": "Responsible for providing authoritative data on urban functional area divisions."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfEcology",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Ecology and Environment",
+              "comment": "Responsible for monitoring UAV flight noise pollution and investigating violations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfPublicSecurity",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Public Security",
+              "comment": "Responsible for maintaining public order related to UAV noise and investigating illegal flights."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:RegulatedUAVFlight",
+              "type": "lro:RegulatedActivity",
+              "label": "Civil UAV Flight in Urban Built-up Areas",
+              "comment": "The flight of civil light and small UAVs at altitudes below 120 meters within urban built-up areas of the PRC, which is the subject of this regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:LightSmallUAV",
+              "type": "lro:UAVCategory",
+              "label": "Light and Small Civil UAV",
+              "comment": "A category of civil UAV with a maximum take-off weight between 250 grams and 25 kilograms, as defined in the regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:AltitudeLimitRule_120m",
+              "type": "lro:LegislativeRule",
+              "label": "Altitude Limit for Regulated UAV Flights",
+              "comment": "Regulated UAV flights must operate at an altitude below 120 meters above the ground."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:AltitudeValue_120m",
+              "type": "lapeo:QuantitativeValue",
+              "label": "120 meters",
+              "comment": "The maximum altitude for UAV flights covered by this regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:WeightRangeRule_LightSmallUAV",
+              "type": "lro:LegislativeRule",
+              "label": "Weight Range for Regulated UAVs",
+              "comment": "The regulation applies to UAVs with a maximum take-off weight from 250 grams to 25 kilograms."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:WeightValue_250g",
+              "type": "lapeo:QuantitativeValue",
+              "label": "250 grams",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:WeightValue_25kg",
+              "type": "lapeo:QuantitativeValue",
+              "label": "25 kilograms",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:SchoolTeachingArea",
+              "type": "lro:LocationClassification",
+              "label": "School Teaching Area",
+              "comment": "An area including school buildings used for teaching and research, and the surrounding 50-meter zone. Subject to the strictest noise limits."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:ResidentialArea",
+              "type": "lro:LocationClassification",
+              "label": "Residential Area",
+              "comment": "An area primarily consisting of residential buildings, with different noise limits for daytime and nighttime."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:CommercialArea",
+              "type": "lro:LocationClassification",
+              "label": "Commercial Area",
+              "comment": "An area dominated by commercial, business, financial, and entertainment activities."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_SchoolArea",
+              "type": "lro:LegislativeRule",
+              "label": "Noise Limit for School Teaching Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 50 dBA in school teaching areas during teaching hours."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_50dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "50 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_ResidentialAreaDay",
+              "type": "lro:LegislativeRule",
+              "label": "Daytime Noise Limit for Residential Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 55 dBA in residential areas."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_55dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "55 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_CommercialArea",
+              "type": "lro:LegislativeRule",
+              "label": "Noise Limit for Commercial Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 65 dBA in commercial areas."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_65dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "65 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_ResidentialAreaNight",
+              "type": "lro:LegislativeRule",
+              "label": "Nighttime Noise Limit for Residential Areas",
+              "comment": "During nighttime (22:00 to 06:00), the noise limit in residential areas must not exceed 45 dBA."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_45dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "45 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Mandate_EcologyDept_NoiseMonitoring",
+              "type": "lro:GovernmentalMandate",
+              "label": "Mandate for Noise Monitoring and Enforcement",
+              "comment": "The mandate for Ecology and Environment departments to monitor UAV noise, assess pollution, and enforce regulations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Penalty_FineForNoiseViolation",
+              "type": "lro:Penalty",
+              "label": "Administrative Fine for Noise Violation",
+              "comment": "A fine imposed by the Ecology and Environment department for repeated or severe noise limit violations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:FineStructure_2kTo20k",
+              "type": "lro:PenaltyStructure",
+              "label": "Fine Structure from 2,000 to 20,000 RMB",
+              "comment": "Specifies the monetary range for the administrative fine."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:CurrencyValue_2000RMB",
+              "type": "lapeo:QuantitativeValue",
+              "label": "2000 RMB",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:CurrencyValue_20000RMB",
+              "type": "lapeo:QuantitativeValue",
+              "label": "20000 RMB",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Penalty_LicenseRevocation",
+              "type": "lro:Penalty",
+              "label": "Flight License Suspension or Revocation",
+              "comment": "A severe penalty for operators who commit serious or repeated violations, resulting in the suspension or revocation of their flight license by the civil aviation authority."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Exemption_EmergencyMissions",
+              "type": "lro:Exemption",
+              "label": "Exemption for Emergency Missions",
+              "comment": "UAVs performing emergency tasks for public interest (e.g., rescue, medical, police) are temporarily exempt from the noise limits."
+            },
+            "similar_entities": []
+          }
+        ],
+        "update_needed": true,
+        "success": true,
+        "text_id": "fake_regulator"
+      }
+    }
+  ],
+  "classifications": [
+    {
+      "id": "fake_regulator",
+      "result": {
+        "original_text": "\n**国家低空经济发展与安全监管总局**\n**中华人民共和国教育部**\n**中华人民共和国住房和城乡建设部**\n**中华人民共和国生态环境部**\n**中华人民共和国公安部**\n**文 件**\n\n国低空管发〔2025〕28号\n签发人：李建国\n\n**国家五部委关于印发《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》的通知**\n\n各省、自治区、直辖市人民政府，国务院各部委、各直属机构：\n\n为规范我国低空经济发展，有效控制民用无人驾驶航空器在城市上空飞行时产生的噪声污染，维护学校、居民区等重点区域的正常教学、工作和生活秩序，保障人民群众的合法环境权益，促进民用无人驾驶航空器产业健康、有序、可持续发展，根据《中华人民共和国环境保护法》、《中华人民共和国噪声污染防治法》、《中华人民共和国民用航空法》及国务院《无人驾驶航空器飞行管理暂行条例》等相关法律法规，国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部，共同研究并制定了《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》。\n\n现将该办法印发给你们，请结合本地区、本部门实际情况，认真贯彻执行。在执行过程中遇到的重要问题，请及时向国家低空经济发展与安全监管总局报告。\n\n附件：《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》\n\n国家低空经济发展与安全监管总局（印）\n中华人民共和国教育部（印）\n中华人民共和国住房和城乡建设部（印）\n中华人民共和国生态环境部（印）\n中华人民共和国公安部（印）\n\n2025年9月3日\n\n---\n\n### **附件**\n\n### **城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）**\n\n#### **第一章 总 则**\n\n**第一条 立法目的**\n为规范民用无人驾驶航空器（以下简称“无人机”）在城市重点区域上空飞行活动产生的噪声影响，保护和改善声环境质量，保障公众正常学习、工作和生活，维护社会和谐稳定，促进低空经济健康发展，依据国家相关法律法规，制定本办法。\n\n**第二条 适用范围**\n本办法适用于在中华人民共和国境内城市建成区内，对地高度低于120米的民用轻、小型无人机（最大起飞重量在250克至25公斤之间）的飞行噪声管理活动。\n执行军事、警务、应急救援等特殊任务的无人机飞行活动，不适用本办法。\n\n**第三条 术语和定义**\n本办法中下列术语的含义是：\n（一）**无人机飞行噪声**：指无人机在飞行、悬停、起降等运行状态下，由其动力系统、螺旋桨及气动效应产生的，向周围环境辐射的声能。\n（二）**A计权等效声级（Leq, dBA）**：指在规定的测量时间内，用A计权网络测得的、能量上等于该时段内非稳态噪声的稳态噪声声级。是评价环境噪声影响的主要物理量。\n（三）**学校教学区**：指各级各类学校（含幼儿园）用于教学、科研、实验、室内外活动的建筑及周边50米范围内的区域。\n（四）**居民区**：指以住宅建筑为主，配套建设有基本公共服务设施的区域，包括纯居住区和商住混合区中的居住部分。\n（五）**商业区**：指以商业、商务、金融、娱乐等活动为主的区域。\n\n**第四条 基本原则**\n无人机飞行噪声管理遵循以下基本原则：\n（一）**源头控制与过程监管相结合**：既要对无人机产品的设计制造环节提出噪声控制要求，也要对实际飞行活动进行严格监管。\n（二）**分类管理与区域施策相结合**：根据城市功能区域对声环境的不同要求，实施差异化的噪声限值标准。\n（三）**协同共治与社会监督相结合**：明确各级政府部门的管理职责，鼓励企业自律，畅通公众监督和投诉渠道。\n\n**第五条 部门职责**\n（一）**国家低空经济发展与安全监管总局**：牵头制定无人机飞行噪声相关政策法规和标准，统筹协调全国范围内的监督管理工作。\n（二）**生态环境部门**：负责城市声环境质量监测网络的建设与管理，对无人机飞行噪声污染情况进行监测、评估，并依法查处违法行为。\n（三）**公安部门**：负责维护空中公共秩序，协助处理因无人机噪声引发的社会治安问题，依法查处违规飞行的行为。\n（四）**住房和城乡建设部门**：负责提供城市功能区域划分的权威数据，指导地方将无人机噪声控制要求纳入城市规划管理。\n（五）**教育部门**：负责界定和公布本行政区域内学校教学区的范围和重要时段，并协同相关部门加强对学校周边空域的噪声监管。\n地方各级人民政府应根据本办法，结合本地实际，建立健全跨部门的协同监管机制。\n\n#### **第二章 噪声限值与区域划分**\n\n**第六条 噪声限值标准**\n在城市重点区域上空飞行的无人机，其在地面敏感建筑物外1米处产生的A计权等效声级不得超过以下限值：\n（一）**学校教学区**：**50分贝（dBA）**；\n（二）**居民区**：**55分贝（dBA）**；\n（三）**商业区**：**65分贝（dBA）**。\n\n**第七条 学校教学区特别规定**\n在学校教学区，周一至周五的正常教学时间（通常为上午8:00至12:00，下午14:00至17:00）以及国家和地方规定的考试期间，应严格执行50分贝的噪声限值。在其他时间段，可参照居民区标准执行，但不得影响学校正常的教学秩序和师生休息。\n\n**第八条 居民区特别规定**\n在居民区，夜间（北京时间22:00至次日6:00）的噪声限值应在55分贝的基础上从严控制，具体标准由地方人民政府根据实际情况另行规定，但不得高于45分贝。法定节假日期间，地方管理部门可根据公众活动需求，对特定时段的噪声限值进行临时性、小幅度的调整，并提前向社会公告。\n\n**第九条 区域交叉与复合**\n当飞行路径跨越不同功能区域，或飞行下方为功能复合型区域（如商住混合楼宇）时，应以最严格的噪声限值标准作为该航段的执行依据。\n\n**第十条 重点区域公布**\n市、县级人民政府应组织相关部门，在本办法生效后六个月内，完成对本行政区域内学校教学区、居民区、商业区等重点区域的划定、勘界，并利用官方网站、地理信息系统等方式向社会公布，形成“无人机噪声敏感区域电子地图”，并及时更新。\n\n#### **第三章 监督与管理**\n\n**第十一条 生产与销售管理**\n无人机生产者应采用先进的降噪技术，优化产品设计，从源头降低飞行噪声。在其产品说明书和外包装上，应以显著方式标明该型号无人机在标准测试条件下的噪声等级，供消费者参考。\n\n**第十二条 飞行计划与报备**\n无人机运营单位及个人在申请飞行计划时，应在其飞行方案中包含噪声影响评估内容，承诺遵守本办法规定的噪声限值。对于计划在重点区域进行常态化飞行的商业活动（如物流配送、空中勘测），应向当地生态环境部门和公安部门进行飞行噪声报备。\n\n**第十三条 监测网络建设**\n地方生态环境部门应逐步将无人机飞行噪声纳入城市声环境质量监测体系，在学校、大型居民社区等特别敏感的区域布设固定或移动式噪声监测点，实现对重点区域无人机噪声的实时监控、数据采集和超标预警。\n\n**第十四条 公众监督与投诉**\n各级监管部门应建立便捷的公众监督举报机制，如设立“12369”环保举报热线中的无人机噪声专门坐席，或开发移动应用程序（APP），方便公众对违规噪声扰民行为进行举报。接到举报后，相关部门应及时响应、核查和处理。\n\n#### **第四章 法律责任**\n\n**第十五条 警告与整改**\n对于首次违反本办法噪声限值规定，情节较轻且未造成严重后果的，由生态环境部门或公安部门予以口头警告，责令立即停止飞行或改变航线，并要求其限期整改。\n\n**第十六条 行政处罚**\n违反本办法规定，有下列情形之一的，由生态环境部门依据《中华人民共和国噪声污染防治法》等相关法律，处以二千元以上二万元以下的罚款：\n（一）经警告后再次违规飞行的；\n（二）在学校考试期间或居民区夜间等特殊时段超标飞行的；\n（三）因噪声超标引发群体性投诉，造成不良社会影响的；\n（四）拒绝或阻碍监管人员进行噪声监测的。\n\n**第十七条 吊销与暂扣**\n对于情节特别严重、屡教不改或因噪声问题引发重大安全事故或群体性事件的无人机操作员，由民航管理部门依法暂扣或吊销其飞行执照；其运营单位的相关业务许可，可被责令停业整顿。\n\n**第十八条 法律衔接**\n违反本办法，同时构成违反治安管理行为的，由公安机关依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。\n\n#### **第五章 附 则**\n\n**第十九条 特殊情况豁免**\n因执行抢险救灾、医疗救护、应急处突、警务巡逻等符合社会公共利益的紧急任务而需要进入重点区域飞行的无人机，在确保必要性的前提下，可临时豁免本办法规定的噪声限值，但任务结束后应及时向监管部门报备。\n\n**第二十条 解释权**\n本办法由国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部负责解释。\n\n**第二十一条 实施日期**\n本办法自2026年1月1日起施行。试行期为两年。各省、自治区、直辖市可依据本办法，结合本地实际情况，制定实施细则。",
+        "translated_text": "\n**国家低空经济发展与安全监管总局**\n**中华人民共和国教育部**\n**中华人民共和国住房和城乡建设部**\n**中华人民共和国生态环境部**\n**中华人民共和国公安部**\n**文 件**\n\n国低空管发〔2025〕28号\n签发人：李建国\n\n**国家五部委关于印发《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》的通知**\n\n各省、自治区、直辖市人民政府，国务院各部委、各直属机构：\n\n为规范我国低空经济发展，有效控制民用无人驾驶航空器在城市上空飞行时产生的噪声污染，维护学校、居民区等重点区域的正常教学、工作和生活秩序，保障人民群众的合法环境权益，促进民用无人驾驶航空器产业健康、有序、可持续发展，根据《中华人民共和国环境保护法》、《中华人民共和国噪声污染防治法》、《中华人民共和国民用航空法》及国务院《无人驾驶航空器飞行管理暂行条例》等相关法律法规，国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部，共同研究并制定了《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》。\n\n现将该办法印发给你们，请结合本地区、本部门实际情况，认真贯彻执行。在执行过程中遇到的重要问题，请及时向国家低空经济发展与安全监管总局报告。\n\n附件：《城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）》\n\n国家低空经济发展与安全监管总局（印）\n中华人民共和国教育部（印）\n中华人民共和国住房和城乡建设部（印）\n中华人民共和国生态环境部（印）\n中华人民共和国公安部（印）\n\n2025年9月3日\n\n---\n\n### **附件**\n\n### **城市重点区域民用无人驾驶航空器飞行噪声管理办法（试行）**\n\n#### **第一章 总 则**\n\n**第一条 立法目的**\n为规范民用无人驾驶航空器（以下简称“无人机”）在城市重点区域上空飞行活动产生的噪声影响，保护和改善声环境质量，保障公众正常学习、工作和生活，维护社会和谐稳定，促进低空经济健康发展，依据国家相关法律法规，制定本办法。\n\n**第二条 适用范围**\n本办法适用于在中华人民共和国境内城市建成区内，对地高度低于120米的民用轻、小型无人机（最大起飞重量在250克至25公斤之间）的飞行噪声管理活动。\n执行军事、警务、应急救援等特殊任务的无人机飞行活动，不适用本办法。\n\n**第三条 术语和定义**\n本办法中下列术语的含义是：\n（一）**无人机飞行噪声**：指无人机在飞行、悬停、起降等运行状态下，由其动力系统、螺旋桨及气动效应产生的，向周围环境辐射的声能。\n（二）**A计权等效声级（Leq, dBA）**：指在规定的测量时间内，用A计权网络测得的、能量上等于该时段内非稳态噪声的稳态噪声声级。是评价环境噪声影响的主要物理量。\n（三）**学校教学区**：指各级各类学校（含幼儿园）用于教学、科研、实验、室内外活动的建筑及周边50米范围内的区域。\n（四）**居民区**：指以住宅建筑为主，配套建设有基本公共服务设施的区域，包括纯居住区和商住混合区中的居住部分。\n（五）**商业区**：指以商业、商务、金融、娱乐等活动为主的区域。\n\n**第四条 基本原则**\n无人机飞行噪声管理遵循以下基本原则：\n（一）**源头控制与过程监管相结合**：既要对无人机产品的设计制造环节提出噪声控制要求，也要对实际飞行活动进行严格监管。\n（二）**分类管理与区域施策相结合**：根据城市功能区域对声环境的不同要求，实施差异化的噪声限值标准。\n（三）**协同共治与社会监督相结合**：明确各级政府部门的管理职责，鼓励企业自律，畅通公众监督和投诉渠道。\n\n**第五条 部门职责**\n（一）**国家低空经济发展与安全监管总局**：牵头制定无人机飞行噪声相关政策法规和标准，统筹协调全国范围内的监督管理工作。\n（二）**生态环境部门**：负责城市声环境质量监测网络的建设与管理，对无人机飞行噪声污染情况进行监测、评估，并依法查处违法行为。\n（三）**公安部门**：负责维护空中公共秩序，协助处理因无人机噪声引发的社会治安问题，依法查处违规飞行的行为。\n（四）**住房和城乡建设部门**：负责提供城市功能区域划分的权威数据，指导地方将无人机噪声控制要求纳入城市规划管理。\n（五）**教育部门**：负责界定和公布本行政区域内学校教学区的范围和重要时段，并协同相关部门加强对学校周边空域的噪声监管。\n地方各级人民政府应根据本办法，结合本地实际，建立健全跨部门的协同监管机制。\n\n#### **第二章 噪声限值与区域划分**\n\n**第六条 噪声限值标准**\n在城市重点区域上空飞行的无人机，其在地面敏感建筑物外1米处产生的A计权等效声级不得超过以下限值：\n（一）**学校教学区**：**50分贝（dBA）**；\n（二）**居民区**：**55分贝（dBA）**；\n（三）**商业区**：**65分贝（dBA）**。\n\n**第七条 学校教学区特别规定**\n在学校教学区，周一至周五的正常教学时间（通常为上午8:00至12:00，下午14:00至17:00）以及国家和地方规定的考试期间，应严格执行50分贝的噪声限值。在其他时间段，可参照居民区标准执行，但不得影响学校正常的教学秩序和师生休息。\n\n**第八条 居民区特别规定**\n在居民区，夜间（北京时间22:00至次日6:00）的噪声限值应在55分贝的基础上从严控制，具体标准由地方人民政府根据实际情况另行规定，但不得高于45分贝。法定节假日期间，地方管理部门可根据公众活动需求，对特定时段的噪声限值进行临时性、小幅度的调整，并提前向社会公告。\n\n**第九条 区域交叉与复合**\n当飞行路径跨越不同功能区域，或飞行下方为功能复合型区域（如商住混合楼宇）时，应以最严格的噪声限值标准作为该航段的执行依据。\n\n**第十条 重点区域公布**\n市、县级人民政府应组织相关部门，在本办法生效后六个月内，完成对本行政区域内学校教学区、居民区、商业区等重点区域的划定、勘界，并利用官方网站、地理信息系统等方式向社会公布，形成“无人机噪声敏感区域电子地图”，并及时更新。\n\n#### **第三章 监督与管理**\n\n**第十一条 生产与销售管理**\n无人机生产者应采用先进的降噪技术，优化产品设计，从源头降低飞行噪声。在其产品说明书和外包装上，应以显著方式标明该型号无人机在标准测试条件下的噪声等级，供消费者参考。\n\n**第十二条 飞行计划与报备**\n无人机运营单位及个人在申请飞行计划时，应在其飞行方案中包含噪声影响评估内容，承诺遵守本办法规定的噪声限值。对于计划在重点区域进行常态化飞行的商业活动（如物流配送、空中勘测），应向当地生态环境部门和公安部门进行飞行噪声报备。\n\n**第十三条 监测网络建设**\n地方生态环境部门应逐步将无人机飞行噪声纳入城市声环境质量监测体系，在学校、大型居民社区等特别敏感的区域布设固定或移动式噪声监测点，实现对重点区域无人机噪声的实时监控、数据采集和超标预警。\n\n**第十四条 公众监督与投诉**\n各级监管部门应建立便捷的公众监督举报机制，如设立“12369”环保举报热线中的无人机噪声专门坐席，或开发移动应用程序（APP），方便公众对违规噪声扰民行为进行举报。接到举报后，相关部门应及时响应、核查和处理。\n\n#### **第四章 法律责任**\n\n**第十五条 警告与整改**\n对于首次违反本办法噪声限值规定，情节较轻且未造成严重后果的，由生态环境部门或公安部门予以口头警告，责令立即停止飞行或改变航线，并要求其限期整改。\n\n**第十六条 行政处罚**\n违反本办法规定，有下列情形之一的，由生态环境部门依据《中华人民共和国噪声污染防治法》等相关法律，处以二千元以上二万元以下的罚款：\n（一）经警告后再次违规飞行的；\n（二）在学校考试期间或居民区夜间等特殊时段超标飞行的；\n（三）因噪声超标引发群体性投诉，造成不良社会影响的；\n（四）拒绝或阻碍监管人员进行噪声监测的。\n\n**第十七条 吊销与暂扣**\n对于情节特别严重、屡教不改或因噪声问题引发重大安全事故或群体性事件的无人机操作员，由民航管理部门依法暂扣或吊销其飞行执照；其运营单位的相关业务许可，可被责令停业整顿。\n\n**第十八条 法律衔接**\n违反本办法，同时构成违反治安管理行为的，由公安机关依法给予治安管理处罚；构成犯罪的，依法追究刑事责任。\n\n#### **第五章 附 则**\n\n**第十九条 特殊情况豁免**\n因执行抢险救灾、医疗救护、应急处突、警务巡逻等符合社会公共利益的紧急任务而需要进入重点区域飞行的无人机，在确保必要性的前提下，可临时豁免本办法规定的噪声限值，但任务结束后应及时向监管部门报备。\n\n**第二十条 解释权**\n本办法由国家低空经济发展与安全监管总局会同教育部、住房和城乡建设部、生态环境部、公安部负责解释。\n\n**第二十一条 实施日期**\n本办法自2026年1月1日起施行。试行期为两年。各省、自治区、直辖市可依据本办法，结合本地实际情况，制定实施细则。",
+        "was_translated": false,
+        "domain": "lro",
+        "domain_description": "Legal Rules and Operations - relates to regulations, compliance, operational procedures, safety protocols, legal frameworks",
+        "success": true
+      },
+      "timestamp": "2025-09-03T19:21:56.876315"
+    }
+  ],
+  "extractions": [
+    {
+      "id": "fake_regulator",
+      "result": {
+        "domain": "lro",
+        "jsonld": "{\n  \"@context\": {\n    \"lro\": \"https://ontology.lro.org/lro#\",\n    \"lapeo\": \"https://ontology.lro.org/lapeo#\",\n    \"dcterms\": \"http://purl.org/dc/terms/\",\n    \"rdfs\": \"http://www.w3.org/2000/01/rdf-schema#\",\n    \"xsd\": \"http://www.w3.org/2001/XMLSchema#\",\n    \"lapeo:numericValue\": {\n      \"@id\": \"lapeo:numericValue\",\n      \"@type\": \"xsd:decimal\"\n    },\n    \"lro:hasMaxValue\": {\n      \"@id\": \"lro:hasMaxValue\",\n      \"@type\": \"@id\"\n    },\n    \"lro:hasMinValue\": {\n      \"@id\": \"lro:hasMinValue\",\n      \"@type\": \"@id\"\n    },\n    \"lro:appliesTo\": {\n      \"@id\": \"lro:appliesTo\",\n      \"@type\": \"@id\"\n    },\n    \"lro:assignedTo\": {\n      \"@id\": \"lro:assignedTo\",\n      \"@type\": \"@id\"\n    },\n    \"lro:hasPenaltyStructure\": {\n      \"@id\": \"lro:hasPenaltyStructure\",\n      \"@type\": \"@id\"\n    },\n    \"dcterms:creator\": {\n      \"@id\": \"dcterms:creator\",\n      \"@type\": \"@id\"\n    },\n    \"dcterms:hasPart\": {\n      \"@id\": \"dcterms:hasPart\",\n      \"@type\": \"@id\"\n    },\n    \"lro:mandatedBy\": {\n      \"@id\": \"lro:mandatedBy\",\n      \"@type\": \"@id\"\n    },\n    \"lro:isTriggeredBy\": {\n      \"@id\": \"lro:isTriggeredBy\",\n      \"@type\": \"@id\"\n    },\n    \"lro:imposes\": {\n      \"@id\": \"lro:imposes\",\n      \"@type\": \"@id\"\n    }\n  },\n  \"@graph\": [\n    {\n      \"@id\": \"lro:UAVNoiseManagementMeasuresTrial\",\n      \"@type\": \"lro:RegulatoryNorm\",\n      \"rdfs:label\": \"Measures for the Management of Civil Unmanned Aerial Vehicle Flight Noise in Key Urban Areas (Trial)\",\n      \"rdfs:comment\": \"A regulation jointly issued by five Chinese ministries to control noise pollution from civil UAVs in key urban areas, effective from Jan 1, 2026.\",\n      \"dcterms:creator\": [\n        {\n          \"@id\": \"lro:StateAdminLowAltitudeEconomy\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfEducation\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfHousing\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfEcology\"\n        },\n        {\n          \"@id\": \"lro:MinistryOfPublicSecurity\"\n        }\n      ],\n      \"dcterms:hasPart\": [\n        {\n          \"@id\": \"lro:AltitudeLimitRule_120m\"\n        },\n        {\n          \"@id\": \"lro:WeightRangeRule_LightSmallUAV\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_SchoolArea\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_ResidentialAreaDay\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_ResidentialAreaNight\"\n        },\n        {\n          \"@id\": \"lro:NoiseLimitRule_CommercialArea\"\n        }\n      ],\n      \"lro:imposes\": {\n        \"@id\": \"lro:Penalty_FineForNoiseViolation\"\n      }\n    },\n    {\n      \"@id\": \"lro:StateAdminLowAltitudeEconomy\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"State Administration for Low-Altitude Economy Development and Safety Supervision\",\n      \"rdfs:comment\": \"The lead agency responsible for formulating UAV flight noise policies and coordinating national supervision.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfEducation\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Education of the People's Republic of China\",\n      \"rdfs:comment\": \"Responsible for defining and publishing the scope of school teaching areas and strengthening noise supervision around them.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfHousing\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Housing and Urban-Rural Development\",\n      \"rdfs:comment\": \"Responsible for providing authoritative data on urban functional area divisions.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfEcology\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Ecology and Environment\",\n      \"rdfs:comment\": \"Responsible for monitoring UAV flight noise pollution and investigating violations.\"\n    },\n    {\n      \"@id\": \"lro:MinistryOfPublicSecurity\",\n      \"@type\": \"lro:GovernmentalBody\",\n      \"rdfs:label\": \"Ministry of Public Security\",\n      \"rdfs:comment\": \"Responsible for maintaining public order related to UAV noise and investigating illegal flights.\"\n    },\n    {\n      \"@id\": \"lro:RegulatedUAVFlight\",\n      \"@type\": \"lro:RegulatedActivity\",\n      \"rdfs:label\": \"Civil UAV Flight in Urban Built-up Areas\",\n      \"rdfs:comment\": \"The flight of civil light and small UAVs at altitudes below 120 meters within urban built-up areas of the PRC, which is the subject of this regulation.\"\n    },\n    {\n      \"@id\": \"lro:LightSmallUAV\",\n      \"@type\": \"lro:UAVCategory\",\n      \"rdfs:label\": \"Light and Small Civil UAV\",\n      \"rdfs:comment\": \"A category of civil UAV with a maximum take-off weight between 250 grams and 25 kilograms, as defined in the regulation.\"\n    },\n    {\n      \"@id\": \"lro:AltitudeLimitRule_120m\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Altitude Limit for Regulated UAV Flights\",\n      \"rdfs:comment\": \"Regulated UAV flights must operate at an altitude below 120 meters above the ground.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:RegulatedUAVFlight\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:AltitudeValue_120m\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:AltitudeValue_120m\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"120 meters\",\n      \"rdfs:comment\": \"The maximum altitude for UAV flights covered by this regulation.\",\n      \"lapeo:numericValue\": 120,\n      \"lapeo:hasUnit\": \"meter\"\n    },\n    {\n      \"@id\": \"lro:WeightRangeRule_LightSmallUAV\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Weight Range for Regulated UAVs\",\n      \"rdfs:comment\": \"The regulation applies to UAVs with a maximum take-off weight from 250 grams to 25 kilograms.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:RegulatedUAVFlight\"\n      },\n      \"lro:hasMinValue\": {\n        \"@id\": \"lapeo:WeightValue_250g\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:WeightValue_25kg\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:WeightValue_250g\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"250 grams\",\n      \"lapeo:numericValue\": 250,\n      \"lapeo:hasUnit\": \"gram\"\n    },\n    {\n      \"@id\": \"lapeo:WeightValue_25kg\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"25 kilograms\",\n      \"lapeo:numericValue\": 25,\n      \"lapeo:hasUnit\": \"kilogram\"\n    },\n    {\n      \"@id\": \"lro:SchoolTeachingArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"School Teaching Area\",\n      \"rdfs:comment\": \"An area including school buildings used for teaching and research, and the surrounding 50-meter zone. Subject to the strictest noise limits.\"\n    },\n    {\n      \"@id\": \"lro:ResidentialArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"Residential Area\",\n      \"rdfs:comment\": \"An area primarily consisting of residential buildings, with different noise limits for daytime and nighttime.\"\n    },\n    {\n      \"@id\": \"lro:CommercialArea\",\n      \"@type\": \"lro:LocationClassification\",\n      \"rdfs:label\": \"Commercial Area\",\n      \"rdfs:comment\": \"An area dominated by commercial, business, financial, and entertainment activities.\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_SchoolArea\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Noise Limit for School Teaching Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 50 dBA in school teaching areas during teaching hours.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:SchoolTeachingArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_50dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_50dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"50 dBA\",\n      \"lapeo:numericValue\": 50,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_ResidentialAreaDay\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Daytime Noise Limit for Residential Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 55 dBA in residential areas.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:ResidentialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_55dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_55dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"55 dBA\",\n      \"lapeo:numericValue\": 55,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_CommercialArea\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Noise Limit for Commercial Areas\",\n      \"rdfs:comment\": \"The A-weighted equivalent sound level from UAVs shall not exceed 65 dBA in commercial areas.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:CommercialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_65dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_65dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"65 dBA\",\n      \"lapeo:numericValue\": 65,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:NoiseLimitRule_ResidentialAreaNight\",\n      \"@type\": \"lro:LegislativeRule\",\n      \"rdfs:label\": \"Nighttime Noise Limit for Residential Areas\",\n      \"rdfs:comment\": \"During nighttime (22:00 to 06:00), the noise limit in residential areas must not exceed 45 dBA.\",\n      \"lro:appliesTo\": {\n        \"@id\": \"lro:ResidentialArea\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:NoiseValue_45dBA\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:NoiseValue_45dBA\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"45 dBA\",\n      \"lapeo:numericValue\": 45,\n      \"lapeo:hasUnit\": \"dBA\"\n    },\n    {\n      \"@id\": \"lro:Mandate_EcologyDept_NoiseMonitoring\",\n      \"@type\": \"lro:GovernmentalMandate\",\n      \"rdfs:label\": \"Mandate for Noise Monitoring and Enforcement\",\n      \"rdfs:comment\": \"The mandate for Ecology and Environment departments to monitor UAV noise, assess pollution, and enforce regulations.\",\n      \"lro:assignedTo\": {\n        \"@id\": \"lro:MinistryOfEcology\"\n      },\n      \"lro:mandatedBy\": {\n        \"@id\": \"lro:UAVNoiseManagementMeasuresTrial\"\n      }\n    },\n    {\n      \"@id\": \"lro:Penalty_FineForNoiseViolation\",\n      \"@type\": \"lro:Penalty\",\n      \"rdfs:label\": \"Administrative Fine for Noise Violation\",\n      \"rdfs:comment\": \"A fine imposed by the Ecology and Environment department for repeated or severe noise limit violations.\",\n      \"lro:hasPenaltyStructure\": {\n        \"@id\": \"lro:FineStructure_2kTo20k\"\n      }\n    },\n    {\n      \"@id\": \"lro:FineStructure_2kTo20k\",\n      \"@type\": \"lro:PenaltyStructure\",\n      \"rdfs:label\": \"Fine Structure from 2,000 to 20,000 RMB\",\n      \"rdfs:comment\": \"Specifies the monetary range for the administrative fine.\",\n      \"lro:hasMinValue\": {\n        \"@id\": \"lapeo:CurrencyValue_2000RMB\"\n      },\n      \"lro:hasMaxValue\": {\n        \"@id\": \"lapeo:CurrencyValue_20000RMB\"\n      }\n    },\n    {\n      \"@id\": \"lapeo:CurrencyValue_2000RMB\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"2000 RMB\",\n      \"lapeo:numericValue\": 2000,\n      \"lapeo:hasUnit\": \"RMB\"\n    },\n    {\n      \"@id\": \"lapeo:CurrencyValue_20000RMB\",\n      \"@type\": \"lapeo:QuantitativeValue\",\n      \"rdfs:label\": \"20000 RMB\",\n      \"lapeo:numericValue\": 20000,\n      \"lapeo:hasUnit\": \"RMB\"\n    },\n    {\n      \"@id\": \"lro:Penalty_LicenseRevocation\",\n      \"@type\": \"lro:Penalty\",\n      \"rdfs:label\": \"Flight License Suspension or Revocation\",\n      \"rdfs:comment\": \"A severe penalty for operators who commit serious or repeated violations, resulting in the suspension or revocation of their flight license by the civil aviation authority.\"\n    },\n    {\n      \"@id\": \"lro:Exemption_EmergencyMissions\",\n      \"@type\": \"lro:Exemption\",\n      \"rdfs:label\": \"Exemption for Emergency Missions\",\n      \"rdfs:comment\": \"UAVs performing emergency tasks for public interest (e.g., rescue, medical, police) are temporarily exempt from the noise limits.\"\n    }\n  ]\n}",
+        "entity_count": 103,
+        "is_duplicate": false,
+        "similarity_score": 0.0,
+        "success": true
+      },
+      "timestamp": "2025-09-03T19:21:56.876326"
+    }
+  ],
+  "ontology_checks": [
+    {
+      "id": "fake_regulator",
+      "result": {
+        "domain": "lro",
+        "entities_checked": 31,
+        "entities_found": 0,
+        "entities_missing": 31,
+        "missing_entities": [
+          {
+            "entity": {
+              "id": "lro:UAVNoiseManagementMeasuresTrial",
+              "type": "lro:RegulatoryNorm",
+              "label": "Measures for the Management of Civil Unmanned Aerial Vehicle Flight Noise in Key Urban Areas (Trial)",
+              "comment": "A regulation jointly issued by five Chinese ministries to control noise pollution from civil UAVs in key urban areas, effective from Jan 1, 2026."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:StateAdminLowAltitudeEconomy",
+              "type": "lro:GovernmentalBody",
+              "label": "State Administration for Low-Altitude Economy Development and Safety Supervision",
+              "comment": "The lead agency responsible for formulating UAV flight noise policies and coordinating national supervision."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfEducation",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Education of the People's Republic of China",
+              "comment": "Responsible for defining and publishing the scope of school teaching areas and strengthening noise supervision around them."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfHousing",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Housing and Urban-Rural Development",
+              "comment": "Responsible for providing authoritative data on urban functional area divisions."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfEcology",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Ecology and Environment",
+              "comment": "Responsible for monitoring UAV flight noise pollution and investigating violations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:MinistryOfPublicSecurity",
+              "type": "lro:GovernmentalBody",
+              "label": "Ministry of Public Security",
+              "comment": "Responsible for maintaining public order related to UAV noise and investigating illegal flights."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:RegulatedUAVFlight",
+              "type": "lro:RegulatedActivity",
+              "label": "Civil UAV Flight in Urban Built-up Areas",
+              "comment": "The flight of civil light and small UAVs at altitudes below 120 meters within urban built-up areas of the PRC, which is the subject of this regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:LightSmallUAV",
+              "type": "lro:UAVCategory",
+              "label": "Light and Small Civil UAV",
+              "comment": "A category of civil UAV with a maximum take-off weight between 250 grams and 25 kilograms, as defined in the regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:AltitudeLimitRule_120m",
+              "type": "lro:LegislativeRule",
+              "label": "Altitude Limit for Regulated UAV Flights",
+              "comment": "Regulated UAV flights must operate at an altitude below 120 meters above the ground."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:AltitudeValue_120m",
+              "type": "lapeo:QuantitativeValue",
+              "label": "120 meters",
+              "comment": "The maximum altitude for UAV flights covered by this regulation."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:WeightRangeRule_LightSmallUAV",
+              "type": "lro:LegislativeRule",
+              "label": "Weight Range for Regulated UAVs",
+              "comment": "The regulation applies to UAVs with a maximum take-off weight from 250 grams to 25 kilograms."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:WeightValue_250g",
+              "type": "lapeo:QuantitativeValue",
+              "label": "250 grams",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:WeightValue_25kg",
+              "type": "lapeo:QuantitativeValue",
+              "label": "25 kilograms",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:SchoolTeachingArea",
+              "type": "lro:LocationClassification",
+              "label": "School Teaching Area",
+              "comment": "An area including school buildings used for teaching and research, and the surrounding 50-meter zone. Subject to the strictest noise limits."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:ResidentialArea",
+              "type": "lro:LocationClassification",
+              "label": "Residential Area",
+              "comment": "An area primarily consisting of residential buildings, with different noise limits for daytime and nighttime."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:CommercialArea",
+              "type": "lro:LocationClassification",
+              "label": "Commercial Area",
+              "comment": "An area dominated by commercial, business, financial, and entertainment activities."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_SchoolArea",
+              "type": "lro:LegislativeRule",
+              "label": "Noise Limit for School Teaching Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 50 dBA in school teaching areas during teaching hours."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_50dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "50 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_ResidentialAreaDay",
+              "type": "lro:LegislativeRule",
+              "label": "Daytime Noise Limit for Residential Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 55 dBA in residential areas."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_55dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "55 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_CommercialArea",
+              "type": "lro:LegislativeRule",
+              "label": "Noise Limit for Commercial Areas",
+              "comment": "The A-weighted equivalent sound level from UAVs shall not exceed 65 dBA in commercial areas."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_65dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "65 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:NoiseLimitRule_ResidentialAreaNight",
+              "type": "lro:LegislativeRule",
+              "label": "Nighttime Noise Limit for Residential Areas",
+              "comment": "During nighttime (22:00 to 06:00), the noise limit in residential areas must not exceed 45 dBA."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:NoiseValue_45dBA",
+              "type": "lapeo:QuantitativeValue",
+              "label": "45 dBA",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Mandate_EcologyDept_NoiseMonitoring",
+              "type": "lro:GovernmentalMandate",
+              "label": "Mandate for Noise Monitoring and Enforcement",
+              "comment": "The mandate for Ecology and Environment departments to monitor UAV noise, assess pollution, and enforce regulations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Penalty_FineForNoiseViolation",
+              "type": "lro:Penalty",
+              "label": "Administrative Fine for Noise Violation",
+              "comment": "A fine imposed by the Ecology and Environment department for repeated or severe noise limit violations."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:FineStructure_2kTo20k",
+              "type": "lro:PenaltyStructure",
+              "label": "Fine Structure from 2,000 to 20,000 RMB",
+              "comment": "Specifies the monetary range for the administrative fine."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:CurrencyValue_2000RMB",
+              "type": "lapeo:QuantitativeValue",
+              "label": "2000 RMB",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lapeo:CurrencyValue_20000RMB",
+              "type": "lapeo:QuantitativeValue",
+              "label": "20000 RMB",
+              "comment": ""
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Penalty_LicenseRevocation",
+              "type": "lro:Penalty",
+              "label": "Flight License Suspension or Revocation",
+              "comment": "A severe penalty for operators who commit serious or repeated violations, resulting in the suspension or revocation of their flight license by the civil aviation authority."
+            },
+            "similar_entities": []
+          },
+          {
+            "entity": {
+              "id": "lro:Exemption_EmergencyMissions",
+              "type": "lro:Exemption",
+              "label": "Exemption for Emergency Missions",
+              "comment": "UAVs performing emergency tasks for public interest (e.g., rescue, medical, police) are temporarily exempt from the noise limits."
+            },
+            "similar_entities": []
+          }
+        ],
+        "update_needed": true,
+        "success": true,
+        "text_id": "fake_regulator"
+      },
+      "timestamp": "2025-09-03T19:21:56.876336"
+    }
+  ],
+  "pipeline_stats": {
+    "total_processed": 1,
+    "total_classifications": 1,
+    "total_extractions": 1,
+    "total_ontology_checks": 1,
+    "classifier_final_stats": {
+      "total_processed": 1,
+      "translated_texts": 0,
+      "classified_texts": 1,
+      "peo_classified": 0,
+      "info_classified": 0,
+      "lro_classified": 1,
+      "unclassified": 0,
+      "errors": 0
+    },
+    "extractor_final_stats": {
+      "total_processed": 1,
+      "successful_extractions": 1,
+      "duplicates_detected": 0,
+      "entities_extracted": 103,
+      "errors": 0,
+      "knowledge_base_size": {
+        "peo": 0,
+        "info": 0,
+        "lro": 1
+      }
+    },
+    "editor_final_stats": {
+      "total_checked": 1,
+      "entities_found": 0,
+      "entities_missing": 31,
+      "ontologies_updated": 0,
+      "updates_skipped": 0,
+      "errors": 0,
+      "pending_updates": {
+        "peo": 0,
+        "info": 0,
+        "lro": 0
+      }
+    },
+    "llm_service_stats": {
+      "model_name": "gemini-2.5-pro",
+      "base_url": "https://yunwu.ai/v1",
+      "request_count": 2,
+      "max_retries": 3,
+      "timeout_seconds": 300,
+      "temperature": 0.8,
+      "max_tokens": 65000,
+      "rate_limit_delay": 2.0
+    }
+  },
+  "processing_info": {
+    "start_time": "2025-09-03T19:20:22.470212",
+    "total_texts": 1,
+    "batch_size": 50,
+    "total_batches": 1,
+    "end_time": "2025-09-03T19:21:56.877735"
+  }
+}

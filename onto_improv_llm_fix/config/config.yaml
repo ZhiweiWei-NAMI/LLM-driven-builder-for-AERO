@@ -1,0 +1,96 @@
+# Orion Pipeline Configuration
+# Configuration for the LAPEO ontology enrichment pipeline
+# Note: Many settings can be overridden by environment variables in .env file
+
+# File paths (can be overridden by environment variables)
+paths:
+  ontology_file: "data/input/ontology/core.ttl"           # Main ontology file
+  # Domain-specific ontology directory and files
+  ontology_dir: "data/input/ontology"                     # Directory containing domain ontologies
+  domain_ontology_files:
+    - "data/input/ontology/lapeo.ttl"     # Physical Environment Ontology (peo)
+    - "data/input/ontology/lainfo.ttl"    # Information Environment Ontology (info)
+    - "data/input/ontology/larule.ttl"    # Legal Rules Ontology (lro)
+    - "data/input/ontology/core.ttl"      # Core Concepts Ontology
+  # Additional ontology files for reference (relative to rel_onto directory)
+  additional_ontology_files:
+    - "../rel_onto/sosa.ttl"
+    - "../rel_onto/ssn.ttl"
+    - "../rel_onto/geo.ttl"
+    - "../rel_onto/time.ttl"
+    - "../rel_onto/dronetology.owl"
+    - "../rel_onto/Onto4drone_v1.0.2.owl"
+    - "../rel_onto/iao.owl"
+    - "../rel_onto/QUDT-all-in-one-OWL.ttl"
+  # Data input configuration
+  text_corpus: "data/input/data"                          # Directory containing md and ndjson subdirectories
+  log_file: "data/output/logs/ontology_improvement.log"   # Override with LOG_FILE
+  extracted_triples_dir: "data/output/extracted_triples/" # Override with EXTRACTED_TRIPLES_DIR
+  edit_suggestions_dir: "data/output/edit_suggestions/"   # Override with EDIT_SUGGESTIONS_DIR
+  classifications_dir: "data/output/classifications/"     # Directory for classification results
+  ontology_checks_dir: "data/output/ontology_checks/"     # Directory for ontology check results
+
+# LLM Configuration (OpenAI Compatible)
+llm:
+  # API Configuration (overridden by .env variables)
+  api_key_env_var: "OPENAI_API_KEY"     # Environment variable for API key
+  base_url_env_var: "OPENAI_API_BASE"   # Environment variable for API base URL (matches your .env)
+  model_env_var: "LLM_MODEL"            # Environment variable for model name (matches your .env)
+
+  # Default values (used if env vars not set)
+  default_model: "gemini-2.5-pro"       # Default model (matches your .env)
+  default_base_url: "https://yunwu.ai/v1"  # Default base URL (matches your .env)
+
+  # Request settings (can be overridden by env vars)
+  max_retries: 3                        # Override with LLM_MAX_RETRIES
+  timeout_seconds: 300                  # Override with LLM_TIMEOUT_SECONDS (increased for large batches)
+  temperature: 1.0                      # Override with LLM_TEMPERATURE (matches your .env)
+  max_tokens: 65000                     # Override with LLM_MAX_TOKENS (Gemini 2.5 Pro limit)
+  rate_limit_requests_per_minute: 60    # Override with LLM_RATE_LIMIT_RPM
+
+# Processing Configuration (can be overridden by environment variables)
+processing:
+  batch_size: 20                     # Main processing batch size - Override with BATCH_SIZE
+  max_concurrent_requests: 3         # Override with MAX_CONCURRENT_REQUESTS
+  enable_async: true                 # Enable asynchronous processing
+  save_intermediate_results: true    # Save results after each batch
+
+  # Similarity and deduplication settings
+  similarity_threshold: 0.85         # Threshold for entity similarity detection (0-1)
+  update_threshold: 5                # Minimum missing entities before updating ontology
+
+  # File processing settings
+  file_types: ["md"]                 # File types to process from data directory (only MD files)
+
+
+# Text Processing
+text:
+  min_text_length: 50               # Minimum text length to process
+  max_text_length: 50000            # Maximum text length for LLM input (increased for 1M context model)
+  chunk_overlap: 200                # Overlap when splitting long texts (increased for better context)
+  
+# Output Configuration
+output:
+  pretty_print_json: true           # Format JSON output for readability
+  include_timestamps: true          # Include timestamps in output files
+  compress_large_files: false       # Compress output files if they're large
+  
+# Logging Configuration
+logging:
+  level: "INFO"                     # Override with LOG_LEVEL
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  max_file_size_mb: 100            # Maximum log file size before rotation
+  backup_count: 5                  # Number of backup log files to keep
+
+# Validation Configuration
+validation:
+  validate_rdf_syntax: true        # Override with VALIDATE_RDF_SYNTAX
+  validate_json_ld: true           # Override with VALIDATE_JSON_LD
+  strict_mode: false               # Override with STRICT_MODE
+
+# Development/Testing
+development:
+  mock_llm_responses: false        # Use mock responses instead of real API calls
+  sample_size: 3                   # Process only 3 MD files for testing
+  start_index: 0                   # Override with START_INDEX (starting index for resuming processing)
+  debug_mode: false                # Override with ENABLE_DEBUG_MODE
